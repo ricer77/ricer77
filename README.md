@@ -72,6 +72,11 @@
 
 ---
 
+### 📫 Contacto
+<p align="left">
+  <a href="https://www.linkedin.com/in/cristobal-delgado-solis/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3a3a3a,100:000000&height=100&section=footer" />
 </p>
