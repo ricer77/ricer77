@@ -51,8 +51,11 @@
 ### 📊 Estadísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ricer77&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ricer77&layout=compact&theme=dark&hide_border=true&bg_color=0d1117" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" />
+</p>
+<p align="center">
+  <img height="180" src="./profile-summary-card-output/github_dark/3-stats.svg" />
+  <img height="180" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
 </p>
 
 <p align="center">
