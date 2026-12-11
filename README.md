@@ -19,7 +19,7 @@
 
 ### 🤘 Sobre mí
 
-- 📍 Valdivia, Chile
+- 📍 Concepción, Chile
 - 💻 Desarrollador **Full Stack** con **Python**, **PHP / Laravel** y **JavaScript**
 - 🤖 Integrando **Inteligencia Artificial** en aplicaciones web: LLMs, agentes y automatización
 - 🌱 Aprendiendo: IA generativa, RAG y Machine Learning
